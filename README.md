@@ -2,7 +2,7 @@
 
 ## 📌 Introduction
 
-Bienvenue dans le dépôt de mon **TP 2 : Mini Application de Réalité Augmentée avec Intelligence Artificielle**. Ce projet a été développé dans le cadre de ma 4ème année en Génie Informatique à l'**ENSA Berrechid**.
+Bienvenue dans le dépôt de mon **TP 2 : Mini Application de Réalité Augmentée avec Intelligence Artificielle**. Ce projet a été développé dans le cadre de ma 4ème année en Big data et système d'informations à l'**ENSA Berrechid**.
 
 L'application établit un pont interactif en temps réel entre le monde physique (reconnaissance d'objets), la réalité augmentée (superposition virtuelle) et l'intelligence artificielle (analyse visuelle avancée).
 
