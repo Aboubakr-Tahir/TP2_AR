@@ -1,4 +1,4 @@
-# 🐐 Mini Application de Réalité Augmentée avec Intelligence Artificielle (TP 2)
+# 🐐 Mini Application de Réalité Augmentée avec Intelligence Artificielle (TP 2) (Groupe : Aboubakr Tahir et Younes Lyazidi)
 
 ## 📌 Introduction
 
